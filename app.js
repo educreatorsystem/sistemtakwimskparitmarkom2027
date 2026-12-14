@@ -31,7 +31,6 @@ const HOLIDAY_PERIODS_2027 = Object.freeze([
   { id:'feb-ramadan', start:'2027-02-08', end:'2027-02-08', title:'Awal Ramadan', type:'Cuti Negeri', scope:'Johor', icon:'🌙' },
   { id:'feb-cny-replace-johor', start:'2027-02-09', end:'2027-02-09', title:'Cuti Ganti Tahun Baharu Cina (Hari Kedua)', type:'Cuti Umum', scope:'Johor', icon:'🧧' },
   { id:'feb-kpm-cny-2', start:'2027-02-09', end:'2027-02-12', title:'Cuti Tambahan KPM – Tahun Baharu Cina', type:'Cuti Sekolah', scope:'Sekolah Johor • Kumpulan B', icon:'🎒' },
-  { id:'feb-valentine', start:'2027-02-14', end:'2027-02-14', title:'Hari Valentine', type:'Sambutan', scope:'Sambutan', icon:'💝' },
   { id:'feb-lantern', start:'2027-02-20', end:'2027-02-20', title:'Pesta Tanglung / Chap Goh Mei', type:'Perayaan', scope:'Perayaan Cina', icon:'🏮' },
   { id:'feb-nuzul', start:'2027-02-24', end:'2027-02-24', title:'Nuzul Al-Quran', type:'Perayaan', scope:'Islam', icon:'📖' },
 
@@ -65,7 +64,6 @@ const HOLIDAY_PERIODS_2027 = Object.freeze([
   { id:'jul-hol-sultan-replace', start:'2027-07-12', end:'2027-07-12', title:'Cuti Ganti Hari Hol Almarhum Sultan Iskandar', type:'Cuti Negeri', scope:'Johor', icon:'🕊️' },
 
   // OGOS & SEPTEMBER
-  { id:'aug-chinese-valentine', start:'2027-08-08', end:'2027-08-08', title:"Chinese Valentine\'s Day", type:'Perayaan', scope:'Perayaan Cina', icon:'💞' },
   { id:'aug-maulid', start:'2027-08-15', end:'2027-08-15', title:'Maulidur Rasul', type:'Cuti Umum', scope:'Johor', icon:'🕌' },
   { id:'aug-maulid-replace', start:'2027-08-16', end:'2027-08-16', title:'Cuti Ganti Maulidur Rasul', type:'Cuti Umum', scope:'Johor', icon:'🕌' },
   { id:'aug-ghost', start:'2027-08-16', end:'2027-08-16', title:'Ghost Festival', type:'Perayaan', scope:'Perayaan Cina', icon:'🏮' },
